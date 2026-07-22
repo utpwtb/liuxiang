@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -d \"C:\\\\bbb\\\\liuxiang\\\\pmid-results-f38df76ed6ac4ec8\\\\mineru_output\"/*/)",
+      "Bash(ls \"C:\\\\bbb\\\\liuxiang\\\\pmid-results-f38df76ed6ac4ec8\\\\mineru_output\\\\batch_results\"/batch_*.json)",
+      "Bash(python -c ':*)",
+      "Bash(python add_fu_fields.py)",
+      "Bash(python -c ' *)"
+    ]
+  }
+}

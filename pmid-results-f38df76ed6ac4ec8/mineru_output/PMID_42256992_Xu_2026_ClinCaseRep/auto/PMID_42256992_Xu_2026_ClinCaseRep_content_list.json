@@ -1,0 +1,760 @@
+[
+    {
+        "type": "text",
+        "text": "CASE REPORT OPEN ACCESS",
+        "bbox": [
+            85,
+            134,
+            304,
+            152
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Intracranial Solitary Fibrous Tumors With Glandular and Papillary Structures: A Case Report",
+        "text_level": 1,
+        "bbox": [
+            70,
+            186,
+            895,
+            240
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Tingting Xu<sup>1,2</sup> | Shasha Zheng<sup>3</sup> | Leiming Wang<sup>1</sup>",
+        "bbox": [
+            70,
+            249,
+            423,
+            265
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "<sup>1</sup>Department of Pathology, Xuanwu Hospital Capital Medical University, Beijing, China | <sup>2</sup>Department of Pathology, Central Hospital Affiliated to Shandong First Medical University, Jinan, Shandong Province, China | <sup>3</sup>Department of Radiology, Xuanwu Hospital Capital Medical University, Beijing, China",
+        "bbox": [
+            68,
+            276,
+            873,
+            319
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Correspondence: Leiming Wang (wangleiming0918@163.com)",
+        "bbox": [
+            70,
+            333,
+            428,
+            347
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Received: 25 January 2026 | Revised: 4 April 2026 | Accepted: 6 May 2026",
+        "bbox": [
+            70,
+            354,
+            505,
+            368
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Keywords: NAB2 | next-generation sequencing | solitary fibrous tumor | STAT-6",
+        "bbox": [
+            70,
+            374,
+            517,
+            388
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "ABSTRACT",
+        "text_level": 2,
+        "bbox": [
+            85,
+            409,
+            186,
+            424
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Solitary fibrous tumor (SFT) is a fibroblastic neoplasm with NAB2 and STAT6 gene fusion as well as STAT6 nuclear expression. Uncommon variants of intracranial SFTs, such as glandular and papillary structures, are extremely rare. We present a rare SFT case in a 64-year-old female demonstrating unprecedented glandular structures and extensive myxoid stromal changes. This morphologic divergence underscores the imperative for molecular validation in SFTs with atypical histologic features. Our findings advocate a refined diagnostic protocol: RNA-based next-generation sequencing (RNA-NGS) must be prioritized in STAT6-immunopositive central nervous system (CNS) mesenchymal tumors when DNA-NGS fails to identify the pathognomonic NAB2::STAT6 fusion, as demonstrated by the resolution of diagnostic ambiguity through detection of a cryptic NAB2- exon4::STAT6-UTR fusion in this case.",
+        "bbox": [
+            82,
+            427,
+            914,
+            560
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "1 | Introduction",
+        "text_level": 2,
+        "bbox": [
+            70,
+            586,
+            216,
+            602
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Intracranial Solitary fibrous tumors (SFTs) are a rare type of mesenchymal neoplasms defined by NAB2::STAT6 fusions, accounting for only < 1% of all primary central nervous system (CNS) tumors [1]. While uncommon variants (e.g., myxoid, lipomatous) are documented, glandular differentiation remains unreported [2]. Here, we report a challenging case of intracranial SFT with unique glandular/papillary structures and myxoid stroma, initially lacking STAT6 fusion on DNA-NGS but confirmed via RNA sequencing. This case illustrates diagnostic challenges and underscores RNA-NGS in resolving ambiguous CNS tumors.",
+        "bbox": [
+            68,
+            617,
+            489,
+            765
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2    |    Case History",
+        "text_level": 2,
+        "bbox": [
+            509,
+            586,
+            653,
+            603
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A 64-year-old female patient developed gait unsteadiness and began experiencing dizziness 3 months ago. Cranial MRI shows a mass, measuring 4.5 × 4.2 × 3.8 cm, located in the right medial temporal lobe and hippocampal region. The mass showed heterogeneously isointense T2-weighted and T1-weighted image signals, with marked heterogeneous enhancement and thickening of the meninges adjacent to the tumor (Figure  1). Intraoperatively, the tumor was adherent to the tentorium, and the entire tumor along with the adherent portion of the tentorium was resected.",
+        "bbox": [
+            507,
+            617,
+            927,
+            765
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "page_number",
+        "text": "1 of 5",
+        "bbox": [
+            885,
+            956,
+            926,
+            970
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "header",
+        "text": "Clinical Case Reports",
+        "bbox": [
+            77,
+            43,
+            280,
+            61
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "header",
+        "text": "WILEY",
+        "bbox": [
+            796,
+            39,
+            926,
+            65
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "header",
+        "text": "Clinical Case Reports Open Access",
+        "bbox": [
+            752,
+            81,
+            926,
+            101
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "page_footnote",
+        "text": "Abbreviations: H&E, Hematoxylin and eosin; MRI, Magnetic resonance imaging; NGS, next-generation sequencing; SFT, Solitary fibrous tumor.",
+        "bbox": [
+            70,
+            874,
+            821,
+            888
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "page_footnote",
+        "text": "This is an open access article under the terms of the Creative Commons Attribution License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.",
+        "bbox": [
+            70,
+            900,
+            882,
+            925
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "page_footnote",
+        "text": "© 2026 The Author(s). Clinical Case Reports published by John Wiley & Sons Ltd.",
+        "bbox": [
+            70,
+            928,
+            490,
+            941
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "footer",
+        "text": "Clinical Case Reports, 2026; 14:e72746 https://doi.org/10.1002/ccr3.72746",
+        "bbox": [
+            70,
+            957,
+            277,
+            980
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/6ea7b57103692eb2bf9d958a12ee1e559250b79aa1e6a447e4ed3cb9a14a71d8.jpg",
+        "image_caption": [
+            "FIGURE 1 | Cranial MRI showed a mass located in the tentorium cerebelli with heterogeneously isointense T1-weighted (A) and T2-weighted (B) image signals, and marked heterogeneous contrast enhancement on axial (C) and sagittal (D) T1-weighted MRI with contrast enhancement."
+        ],
+        "image_footnote": [],
+        "bbox": [
+            203,
+            452,
+            796,
+            901
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Key Clinical Message",
+        "text_level": 2,
+        "bbox": [
+            92,
+            54,
+            252,
+            70
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Intracranial solitary fibrous tumors (SFTs) are rare. This case highlights the significance of unprecedented glandular structures in an SFT harboring a NAB2::STAT6 fusion. Such morphologic divergence underscores the imperative for molecular validation in SFTs presenting with atypical histologic features.",
+        "bbox": [
+            90,
+            76,
+            468,
+            162
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "3 | Differential Diagnosis and Investigations",
+        "text_level": 2,
+        "bbox": [
+            70,
+            196,
+            438,
+            213
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "On histopathological examination tumor cells are spindle to ovoid in shape, mainly arranged in glandular, microcystic and papillary structures (Figure 2A,B). Myxoid stroma also can be seen in some areas (Figure 2C). The surrounding tumor cells are dense and loose alternately. The tumor cells are spindle shape and arranged in storiform or whorled patterns in the dense area (Figure  2D). The stroma contains collagen fiber bundles of different thickness and staghorn vessels. Mitotic figures are commonly observed. Necrosis have not been identified. The tumor cells strongly expressed for Vimentin, CD34 (Figure 2E), STAT-6 (Figure 2F) and BCL-2, without immunopositivity for CK, EMA, SSTR-2, SOX-10, and GFAP. The Ki-67 proliferation index is 30%. ATRX, H3K27me3, INI-1, and BRG-1 expression are preserved. DNA-based next-generation sequencing (NGS) revealed LRP1-NAB2 (LRP1:exon1-NAB2:exon7) fusion, TERT c.-124C> T promoter mutation, NAB2 c.1105G>A (p.E369K) mutation, and ERCC4 c.1905-2A> G mutation. RNA-NGS revealed fusions between NAB2::STAT6 (NAB2-exon4::STAT6- 5′UTR) fusion and LRP1::NAB2 (LRP1-exon1::NAB2-exon7) fusion (Figure 3A,B).",
+        "bbox": [
+            68,
+            226,
+            489,
+            420
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            507,
+            39,
+            927,
+            144
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "4 | Conclusion and Results",
+        "text_level": 2,
+        "bbox": [
+            509,
+            167,
+            739,
+            182
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "According to the 2021 WHO CNS classification (Mitotic figures are 6/mm<sup>2</sup> and without necrosis) [1, 3]. The final pathological diagnosis is Solitary fibrous tumor (SFT), classified as CNS WHO Grade 2. The patient did not receive adjuvant treatment after the operation because of gross total resection of the tumor and WHO Grade 2. She had a disease-free survival time of 6 months.",
+        "bbox": [
+            507,
+            196,
+            927,
+            301
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "5 | Discussion",
+        "text_level": 2,
+        "bbox": [
+            509,
+            328,
+            640,
+            345
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Solitary fibrous tumors (SFTs) are mesenchymal neoplasms driven by NAB2::STAT6 gene fusion [1]. While typically involving the lower limbs, head/neck, or retroperitoneum, intracranial SFTs are rare and predominantly affect individuals aged 50–70years. These",
+        "bbox": [
+            507,
+            359,
+            927,
+            420
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "page_number",
+        "text": "2 of 5",
+        "bbox": [
+            72,
+            955,
+            112,
+            968
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "footer",
+        "text": "Clinical Case Reports, 2026",
+        "bbox": [
+            779,
+            956,
+            926,
+            969
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "image",
+        "img_path": "images/c717d1e727d128132028e2cb7791a4313ff08f768ff8136a90597009db5a99ae.jpg",
+        "image_caption": [
+            "FIGURE 2 | H&E staining showed glandular and microcystic structures (A, B). Myxoid stroma also can be seen (C). The tumor cells are spindle shape and arranged in storiform pattern (D). Immunohistochemistry showed the tumor cells to be strongly and diffusely positive for CD34 (E), and STAT-6 (F)."
+        ],
+        "image_footnote": [],
+        "bbox": [
+            200,
+            39,
+            798,
+            427
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "slow-growing, often asymptomatic tumors are usually detected incidentally on imaging and favor meningioma-associated sites (e.g., tentorium cerebelli, falx cerebri). In this case, the tumor was located in the right tentorium cerebelli region, with imaging characteristics suggestive of meningioma establishing the provisional clinical diagnosis. Classic SFT morphological features typically exhibit a “patternless” growth pattern with alternating loose and dense areas, tumor cells with mild morphology, spindle-shaped and short spindle-shaped, featuring thin-walled, horn-like blood vessels, and collagen fiber bundles of varying thickness in the stroma. Rare histological forms can occur in individual cases, such as melanocyte differentiation, papillary and lipomatous changes, and varying degrees of myxoid stroma in some cases [2]. However, as far as we know, glandular structures in SFT only have been reported in one case, which was described as gland-like spaces [2]. The appearance of glandular and papillary structures increases the difficulty of pathological diagnosis, which requires an exception for metastatic carcinoma or mesenchymal tumors with glandular structures. Our case presented with a large number of glandular structures and myxoid stroma. Immunohistochemical staining showed that tumor cells expressed STAT-6, Vimentin, CD34, and BCL-2. Simultaneous increased mitotic figures are present in celldense areas, but without necrosis. According to the 2021 WHO classification of central nervous system tumors, the histological grading of SFT was Grade 2 [1, 3].",
+        "bbox": [
+            68,
+            510,
+            489,
+            879
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "The NAB2-STAT6 fusion gene caused by 12q13 chromosomal inversions is a hallmark of solitary fibrous tumors (SFTs) [4]. Nuclear",
+        "bbox": [
+            70,
+            891,
+            487,
+            921
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "STAT6 immunoreactivity reliably indicates this fusion and serves as a specific diagnostic marker for SFT. In this case, DNA-based NGS identified an LRP1-exon1::NAB2-exon7 fusion and TERT c.- 124C>T promoter mutation but failed to detect the STAT6::NAB2 fusion. However, given the distinct nuclear expression of STAT6, RNA-based NGS was subsequently performed. This revealed both the LRP1-exon1::NAB2-exon7 fusion and an additional NAB2- exon4::STAT6-UTR fusion, which had not been previously reported. Therefore, in cases with definitive nuclear STAT6 positivity where STAT6::NAB2 fusion is not initially detected by DNA-NGS, RNA-based NGS sequencing is strongly recommended. Notably, this case also harbored the TERT c.-124C>T promoter mutation. Studies suggest that hotspot mutations in the TERT promoter are closely associated with poor prognosis in SFTs [5]. Although this patient has a prolonged disease course, no tumor progression has been observed in the current six-month follow-up, and continued close monitoring is advised.",
+        "bbox": [
+            507,
+            510,
+            927,
+            762
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "6 | Conclusion",
+        "text_level": 2,
+        "bbox": [
+            509,
+            789,
+            643,
+            804
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "The reported SFT case exhibited histopathological features of glandular structures and myxoid stroma. Importantly, while DNA-NGS did not detect the NAB2::STAT6 fusion, RNA-NGS confirmed an NAB2-exon4::STAT6-UTR fusion. This underscores the necessity of prioritizing RNA-NGS in diagnostically challenging mesenchymal tumors of the central nervous system (CNS), particularly those with nuclear STAT6 immunopositivity.",
+        "bbox": [
+            507,
+            818,
+            927,
+            923
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "footer",
+        "text": "Clinical Case Reports, 2026",
+        "bbox": [
+            72,
+            955,
+            218,
+            969
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "page_number",
+        "text": "3 of 5",
+        "bbox": [
+            885,
+            955,
+            926,
+            968
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "chart",
+        "img_path": "images/f64f32b704dce44856941b8164dead711e3433bd14c2ea79b099f0151eefbd55.jpg",
+        "content": "",
+        "chart_caption": [],
+        "chart_footnote": [],
+        "bbox": [
+            85,
+            43,
+            915,
+            268
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "chart",
+        "img_path": "images/d3cb5232d1a3569a030ee3420f804ccbabd73fb32d0e103c0ae776bba5b1c0a2.jpg",
+        "content": "",
+        "chart_caption": [
+            "B",
+            "FIGURE 3 | RNA-NGS revealed NAB2::STAT6 (NAB2-exon4::STAT6-5′UTR) fusion (A, on the left is the NAB2 gene, and on the right is the STAT6 gene) and LRP1::NAB2 (LRP1-exon1::NAB2-exon7) fusion (B, on the left is the NAB2 gene, and on the right is the LRP1 gene) in the tumor."
+        ],
+        "chart_footnote": [],
+        "bbox": [
+            87,
+            299,
+            921,
+            524
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Such approaches are critical to avoid misclassification and ensure accurate molecular characterization.",
+        "bbox": [
+            70,
+            595,
+            487,
+            625
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Author Contributions",
+        "text_level": 2,
+        "bbox": [
+            70,
+            661,
+            215,
+            673
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Leiming Wang: data curation, funding acquisition, investigation, writing – review and editing. Tingting Xu: data curation, methodology, writing – original draft. Shasha Zheng: methodology, resources, writing – original draft.",
+        "bbox": [
+            68,
+            680,
+            489,
+            732
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Acknowledgments",
+        "text_level": 2,
+        "bbox": [
+            72,
+            750,
+            196,
+            763
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "We would like to express our gratitude to the patient and family for allowing the use of the data for this study.",
+        "bbox": [
+            70,
+            769,
+            487,
+            796
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Funding",
+        "text_level": 2,
+        "bbox": [
+            70,
+            814,
+            132,
+            827
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Beijing Nova Program, Grant/Award Number: Z201100006820149.",
+        "bbox": [
+            70,
+            832,
+            460,
+            847
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Ethics Statement",
+        "text_level": 2,
+        "bbox": [
+            72,
+            865,
+            186,
+            878
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Written informed consent for research was obtained from the individual included in the case report.",
+        "bbox": [
+            70,
+            884,
+            487,
+            911
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Consent",
+        "text_level": 2,
+        "bbox": [
+            509,
+            595,
+            569,
+            609
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Written informed consent for publication and use of data were obtained from the patient.",
+        "bbox": [
+            507,
+            615,
+            926,
+            640
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Conflicts of Interest",
+        "text_level": 2,
+        "bbox": [
+            509,
+            659,
+            643,
+            672
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "The authors declare no conflicts of interest.",
+        "bbox": [
+            509,
+            679,
+            766,
+            693
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Data Availability Statement",
+        "text_level": 2,
+        "bbox": [
+            509,
+            710,
+            690,
+            725
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "I confirm that my article contains a Data Availability Statement even if no data is available (list of sample statements) unless my article type does not require one (e.g., Editorials, Corrections, Book Reviews, etc.).",
+        "bbox": [
+            507,
+            730,
+            926,
+            771
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "References",
+        "text_level": 2,
+        "bbox": [
+            509,
+            794,
+            586,
+            808
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "list",
+        "sub_type": "ref_text",
+        "list_items": [
+            "1. D. N. Louis, A. Perry, P. Wesseling, et  al., “The 2021 WHO Classification of Tumors of the Central Nervous System: A Summary,” Neuro-Oncology 23, no. 8 (2021): 1231–1251.",
+            "2. Z. Yao, H. Wu, Y. Hao, et  al., “Papillary Solitary Fibrous Tumor/ Hemangiopericytoma: An Uncommon Morphological Form With NAB2-STAT6 Gene Fusion,” Journal of Neuropathology and Experimental Neurology 78, no. 8 (2019): 685–693."
+        ],
+        "bbox": [
+            509,
+            814,
+            926,
+            852
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "page_number",
+        "text": "4 of 5",
+        "bbox": [
+            72,
+            955,
+            112,
+            968
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "footer",
+        "text": "Clinical Case Reports, 2026",
+        "bbox": [
+            779,
+            956,
+            926,
+            968
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "list",
+        "sub_type": "ref_text",
+        "list_items": [
+            "3. V. Matthijs, R. Beckers, C. V. Broecke, et  al., “Central Nervous System Solitary Fibrous Tumors: Case Series in Accordance With the WHO 2021 Reclassification. Framework for Patient Surveillance,” Acta Neurochirurgica 166, no. 1 (2024): 414.",
+            "4. D. R. Robinson, Y. M. Wu, S. Kalyana-Sundaram, et  al., “Identification of Recurrent NAB2-STAT6 Gene Fusions in Solitary Fibrous Tumor by Integrative Sequencing,” Nature Genetics 45, no. 2 (2013): 180–185.",
+            "5. A. Bahrami, S. Lee, I. M. Schaefer, et al., “TERT Promoter Mutations and Prognosis in Solitary Fibrous Tumor,” Modern Pathology 29, no. 12 (2016): 1511–1522."
+        ],
+        "bbox": [
+            72,
+            40,
+            487,
+            90
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "footer",
+        "text": "Clinical Case Reports, 2026",
+        "bbox": [
+            72,
+            956,
+            218,
+            968
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "page_number",
+        "text": "5 of 5",
+        "bbox": [
+            885,
+            955,
+            926,
+            968
+        ],
+        "page_idx": 4
+    }
+]
